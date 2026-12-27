@@ -1,0 +1,22 @@
+# torch / torchvision 2.7.1 come from the base image (pytorch/pytorch:2.7.1-cuda12.6-cudnn9-runtime); the depot env uses the cu118 build,
+# so fp16 features can differ at ~1e-3 relative level (see agent_runs/submission_container_2026-10-28.md).
+numpy==2.2.6
+scipy==1.15.3
+pillow==12.3.0
+h5py==3.16.0
+tifffile==2025.5.10
+matplotlib==3.10.9
+opencv-python-headless==5.0.0.93
+openslide-bin==4.0.1.2
+openslide-python==1.4.6
+timm==0.9.8
+huggingface_hub==1.32.0
+safetensors==0.8.0
+einops==0.8.2
+PyYAML==6.0.3
+requests==2.34.2
+filelock==3.32.3
+packaging==26.3
+tqdm==4.70.1
+fastapi
+uvicorn

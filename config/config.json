@@ -1,0 +1,11 @@
+{
+  "conch_dir": "conch",
+  "tile": {"read_size": 1024, "tile_size": 512, "mask_min_frac": 0.25},
+  "encode": {"batch_size": 64, "num_workers": 8, "max_tiles": 16000, "budget_s": 600},
+  "sockets": {
+    "years": "overall-survival-years.json",
+    "category": "prostate-cancer-risk-classification.json",
+    "heatmap_dir": "images/prostatectomy-overall-survival-attribution-heatmap",
+    "report": "pathology-report.pdf"
+  }
+}

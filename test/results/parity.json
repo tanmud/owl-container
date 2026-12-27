@@ -1,0 +1,12 @@
+{
+ "cache_max_abs_diff": 1.0267418865395062e-06,
+ "cache_mean_abs_diff": 1.6107377838676373e-07,
+ "cache_corr": 0.9999999999998771,
+ "risk_sd": 0.43712903010847465,
+ "alltile_n": 60,
+ "alltile_corr": 0.9976931383089936,
+ "alltile_mean_abs_diff": 0.02296256237116048,
+ "enc_cos_min": 0.9999799132347107,
+ "enc_cos_mean": 0.9999980330467224,
+ "enc_rel_err_mean": 0.0014587091282010078
+}
